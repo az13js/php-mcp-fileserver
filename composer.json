@@ -1,0 +1,19 @@
+{
+    "name": "mcp/file-server",
+    "description": "MCP协议文件服务器 - 符合Model Context Protocol规范",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "MCPFileServer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MCP Developer"
+        }
+    ]
+}
